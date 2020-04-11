@@ -1,14 +1,14 @@
 ## Documentación
 
 **Índice**
-- [Interfaz](https://github.com/Aphril/iMel/wiki/Home/_edit#interfaz)
-- [Creando Una Composición](https://github.com/Aphril/iMel/wiki/Home/_edit#creando-una-composici%C3%B3n)
-- [Editor](https://github.com/Aphril/iMel/wiki/Home/_edit#editor)
-- [Instanciando Un Objeto](https://github.com/Aphril/iMel/wiki/Home/_edit#instanciando-un-objeto)
-- [Usando La Cámara](https://github.com/Aphril/iMel/wiki/Home/_edit#usando-la-c%C3%A1mara)
-- [Editando La Transformación De Un Objeto](https://github.com/Aphril/iMel/wiki/Home/_edit#editando-la-transformaci%C3%B3n-de-un-objeto)
-- [Deshaciendo y Rehaciendo transformaciones](https://github.com/Aphril/iMel/wiki/Home/_edit#deshaciendo-y-rehaciendo-transformaciones)
-- [Eliminando Objetos](https://github.com/Aphril/iMel/wiki/Home/_edit#eliminado-objetos)
+- [Interfaz](https://github.com/Aphril/iMel/wiki#interfaz)
+- [Creando Una Composición](https://github.com/Aphril/iMel/wiki#creando-una-composici%C3%B3n)
+- [Editor](https://github.com/Aphril/iMel/wiki#editor)
+- [Instanciando Un Objeto](https://github.com/Aphril/iMel/wiki#instanciando-un-objeto)
+- [Usando La Cámara](https://github.com/Aphril/iMel/wiki#usando-la-c%C3%A1mara)
+- [Editando La Transformación De Un Objeto](https://github.com/Aphril/iMel/wiki#editando-la-transformaci%C3%B3n-de-un-objeto)
+- [Deshaciendo y Rehaciendo transformaciones](https://github.com/Aphril/iMel/wiki#deshaciendo-y-rehaciendo-transformaciones)
+- [Eliminando Objetos](https://github.com/Aphril/iMel/wiki#eliminado-objetos)
 
 
 * ### Interfaz.
@@ -180,8 +180,6 @@ Para una mayor precisión **edite los valores en el inspector**, cada eje tiene 
 Para ello, encontrará dos botones con iconos de flechas que apuntan hacia una dirección.
 - **Hacia la izquierda**: Deshace el cambio.
 - **Hacia la derecha**: Rehace el cambio.
-
->Nota: Al seleccionar otro objeto, ya no podrá realizar esta función con el anterior.
 
 * ### Eliminado Objetos.
 
