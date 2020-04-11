@@ -88,3 +88,24 @@ Al instanciar un objeto dentro de su composición, éste aparecerá en la escena
 
 Para iniciar la transformación de los objetos siga éstos pasos:
 1. **Inicia el Modo de ejecución del Inspector**. Solo basta con pulsar sobre el objeto instanciado en la escena, también puede seleccionarlo pulsando la referencia del objeto en la jerarquía. En ambos casos el panel de jerarquía resaltará su objeto con un color **azul claro** y actualizará el inspector, iniciando el modo de ejecución, con los valores actuales de la transformación de su objeto.
+2. **Conoce la ejecución de los Gizmos**. Los Gizmos traen tres diferentes modos: **Mover**, **Rotar** y **Escalar**.
+
+>Nota: Al seleccionar un objeto, éste presentará el modo **Mover** por defecto.
+
+3. **Representación de los ejes**: Cada eje está representado por un color.
+
+- **X**: Color Rojo.
+- **Y**: Color Verde.
+- **Z**: Color Azul.
+
+>Nota: Al pulsar sobre un eje en la escena, éste cambiará su color a un tono **Amarillo**.
+
+4. **Alternando entre modos**: Usted puede cambiar el modo de los gizmos en cualquier momento, para ello, encontrará una lista en la parte lateral derecho de la pantalla, junto al inspector.
+
+- **World Or Local**. Representado por un icono "Global". Alterna la orientación de la posición y rotación de los objetos.
+
+>Nota: **World** siempre mantendrá los ejes conforme al espacio global y **Local** mantiene los ejes conforme a la rotación de su objeto.
+
+- **Move**. Representado por icono con "flechas". Al pulsarlo su estado cambiará a **ejecución**, representado por un tinte **celeste**.
+- **Rotate**. Representado por un icono de "flecha curva". Al pulsarlo su estado cambiará a **ejecución**, representado por un tinte **celeste**.
+- **Scale**.
