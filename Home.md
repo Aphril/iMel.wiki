@@ -3,7 +3,7 @@
 
 * ### Interfaz.
 
-La interfaz muestra una barra de navegación en la parte inferior de de la pantalla, con tres componentes: Home - Build - Store.
+La interfaz muestra una barra de navegación en la parte inferior de de la pantalla, con tres componentes: **Home - Build - Store**.
 
 1. **Home:** Presenta un botón en la parte superior derecha, éste activa una pantalla con contenido exclusivo que es proporcionado por Aphril. El botón situado en la parte inferior de la pantalla, sobre la barra de navegación, titulada "iMel", realiza una llamada a la compra de la suscripción para la aplicación Mel.
  
@@ -11,7 +11,7 @@ La interfaz muestra una barra de navegación en la parte inferior de de la panta
 
 2. **Build:** Aquí puede encontrar un acceso al editor; al seleccionarlo, activará el panel donde usted puede visualizar las composiciones que haya creado, puede navegar en el deslizándo la pantalla hacía la izquierda.
 
->Nota: Si es la primera vez que inicia la aplicación, éste solo mostrará una tarjeta con un símbolo +.
+>Nota: Si es la primera vez que inicia la aplicación, éste solo mostrará una tarjeta con un símbolo **+**.
 
 3. **Store:** En este apartado puede encontrar recursos gratuitos o de paga. La pantalla siempre mostrará un artículo exclusivo en la parte superior, notablemente más grande que los demás artículos.
 
@@ -50,9 +50,17 @@ Hay dos tipos de inventario: Acceso Rápido - Inventario General.
 
 3. **Inspector:** Situado en el lateral derecho de la pantalla, al iniciar una nueva composición el inspector mostrará cuatro botones delimitados:
 
->Nota: Puede acceder a este apartado en cualquier momento pulsando el botón de retroceso de su dispositivo móvil.
+>Nota: Puede acceder a este apartado en cualquier momento pulsando "**MelCreations**" en la jerarquía o el botón de retroceso de su dispositivo móvil.
 
 - **Settings**, Nombre del panel actual .
 - **PostProcesing**, al pulsar el botón, guardará los objetos en su composición y lo llevará a la escena de renderizado.
 - **Save**, al pulsar el botón, guardará los objetos instanciados en su composición.
-- **Quit**, al pulsar el botón, se abrirá una ventana emergente en el que podrá confirmar si sale del editor o continua.
+- **Quit**, al pulsar el botón, se abrirá una ventana emergente en el que podrá confirmar si sale del editor o continua. Si confirma salir, los objetos en su composición serán guardados.
+
+>Nota: Es probable que deba pulsar dos veces para realizar una acción.
+
+**Modo Ejecución**.
+
+>Puede entrar en el modo de ejecución del Inspector pulsando "Composition" en la visita de jerarquía. Éste cambiará de color a un tono azul claro.
+
+Cuándo selecciona un objeto en su composición, el inspector cambiará a modo de ejecución, donde podrá visualizar y editar la transformación de su objeto seleccionado. Al realizar ésto el Inspector mostrará el siguiente contenido:
