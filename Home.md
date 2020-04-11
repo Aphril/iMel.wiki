@@ -59,8 +59,32 @@ Hay dos tipos de inventario: Acceso Rápido - Inventario General.
 
 >Nota: Es probable que deba pulsar dos veces para realizar una acción.
 
-**Modo Ejecución**.
+**Modo Ejecución Del Inspector**.
 
 >Puede entrar en el modo de ejecución del Inspector pulsando "Composition" en la visita de jerarquía. Éste cambiará de color a un tono azul claro.
 
-Cuándo selecciona un objeto en su composición, el inspector cambiará a modo de ejecución, donde podrá visualizar y editar la transformación de su objeto seleccionado. Al realizar ésto el Inspector mostrará el siguiente contenido:
+Cuándo selecciona un objeto en su composición, el inspector cambiará a modo de ejecución, donde podrá visualizar y editar la transformación de su objeto seleccionado. Al realizar ésto, el Inspector mostrará el siguiente contenido:
+- **Nombre del objeto seleccionado:**
+Puede ayudarlo a identificar el objeto que seleccionó. Junto a él, aparecerá una etiqueta llamada "**GameObject**", el cual, identifica que el objeto seleccionado es un elemento de su composición.
+- **Transform:** Se usa para almacenar la **Posición**, **Rotación** y **Escala** de su objeto. Cada tipo, tendrá anidado tres ejes: **X**, **Y**, **Z**.
+
+>Nota: Visite **Editando La Transformación De Un Objeto** para conocer más sobre los ejes.
+
+* ### Instanciando Un Objeto.
+
+>Nota: Para instanciar un objeto primero debe seleccionarlos en la **Barra de acceso rápido** de su inventario.
+
+Para seleccionar un objeto en la **barra de acceso rápido**, debe abrir su inventario general pulsando los cuatro cuadrados pequeños.
+Una vez activado el inventario general, observará que en la **barra de acceso rápido** tiene un recuadro tintado de color **verde**, éste representa el objeto seleccionado actualmente y puede alterar su posición entre los demás espacios. Si usted pulsa sobre algún objeto de su lista, en el inventario general, éste se colocará en el recuadro seleccionado.
+Para instanciarlo dentro de su composición, pulse sobre el objeto que desea, en su barra de acceso rápido. Al hacerlo, el recuadro tintado de color **verde**, se colocará sobre el objeto que pulso.
+
+>Nota: Si no observa ningún objeto en su inventario general, es porque aún no ha descargado ningún paquete de recursos. Para conocer como se realiza ésta acción, diríjase a **Creando Una Composición**.
+
+* ### Editando La Transformación De Un Objeto.
+
+Al instanciar un objeto dentro de su composición, éste aparecerá en la escena y obtendrá una referencia en la jerarquía, justo debajo de **Composition**.
+
+>Nota: Puede ver todos los objetos instanciados en su composición en la jerarquía, pulsando el triángulo que se encuentra a la derecha de **Composition**, éste desplegará una lista en forma de cascada con todos los objetos.
+
+Para iniciar la transformación de los objetos siga éstos pasos:
+1. **Inicia el Modo de ejecución del Inspector**. Solo basta con pulsar sobre el objeto instanciado en la escena, también puede seleccionarlo pulsando la referencia del objeto en la jerarquía. En ambos casos el panel de jerarquía resaltará su objeto con un color **azul claro** y actualizará el inspector, iniciando el modo de ejecución, con los valores actuales de la transformación de su objeto.
